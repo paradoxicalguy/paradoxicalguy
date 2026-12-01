@@ -6,4 +6,6 @@ i also write blogs and descriptive essays sometimes.
 
 https://x.com/abhinavs279 || abhinavsrivastav25098@gmail.com || https://rasmalai123.medium.com  
 
+https://buymeacoffee.com/abhinavsriqe
+
 ~😎
